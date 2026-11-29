@@ -7,6 +7,7 @@ const BangtoPage = lazy(() => import("./pages/BangtoPage.jsx"));
 const MenuPage = lazy(() => import("./pages/MenuPage.jsx"));
 const StorePage = lazy(() => import("./pages/StorePage.jsx"));
 const FranchisePage = lazy(() => import("./pages/FranchisePage.jsx"));
+const AppOrderPage = lazy(() => import("./pages/AppOrderPage.jsx"));
 
 function RouteFallback() {
   return <div className="route-loading" aria-hidden />;
@@ -39,6 +40,14 @@ export default function App() {
             element={
               <Suspense fallback={<RouteFallback />}>
                 <StorePage />
+              </Suspense>
+            }
+          />
+          <Route
+            path="app"
+            element={
+              <Suspense fallback={<RouteFallback />}>
+                <AppOrderPage />
               </Suspense>
             }
           />

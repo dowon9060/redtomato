@@ -147,6 +147,41 @@ img {
   max-width: min(640px, 100%);
 }
 
+.app-order-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.app-order-notes {
+  width: min(640px, 100%);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.app-order-notes li {
+  margin: 0;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  color: var(--text);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.app-order-notes li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.app-order-video {
+  display: block;
+  width: min(320px, 100%);
+  height: auto;
+  border-radius: 24px;
+  background: #111;
+}
+
 .founder-story-section {
   scroll-margin-top: 88px;
 }
@@ -1149,6 +1184,11 @@ img {
 
 .section {
   padding: 110px 0;
+}
+
+.section.app-order-section {
+  padding-top: 8px;
+  padding-bottom: 72px;
 }
 
 .section-soft {
