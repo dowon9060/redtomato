@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { NavLink, Link, Outlet, useLocation } from "react-router-dom";
 import { mainNav, businessName } from "../data/siteContent";
+import { publicAssetUrl } from "../lib/publicAssetUrl.js";
 import SiteFooter from "../components/SiteFooter";
 
 function ScrollToTopOnRoute() {
@@ -31,11 +32,11 @@ export default function MainLayout() {
         <div className="container header-inner">
           <Link to="/" className="logo">
             <img
-              src="/logo.jpg"
+              src={publicAssetUrl("빨간 토마토피자 로고.png")}
               alt={businessName}
               className="logo-img"
-              width={1024}
-              height={389}
+              width={2033}
+              height={773}
               decoding="async"
             />
           </Link>
